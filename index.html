@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CFDI→Excel Pro — Convierte XML del SAT a Excel en 1 clic (100% Offline)</title>
+  <link rel="stylesheet" href="./landing.css" />
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <div class="nav-brand" id="nav-brand">CFDI→Excel Pro</div>
+      <div class="nav-links">
+        <a href="#demo">Demo en Vivo</a>
+        <a href="#comparativa">Comparativa</a>
+        <a href="#precios">Precios</a>
+        <a href="#faq">Preguntas</a>
+        <a id="nav-wa-btn" href="#precios" class="btn btn-teal" style="padding:7px 14px;font-size:13px;">Comprar ahora</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <div>
+        <span class="pill">Anexo 20 SAT · CFDI 3.3 y 4.0 · Pago Único · 100% Offline</span>
+        <h1>Convierte tus XML y ZIP del SAT en un libro Excel de 9 hojas con DIOT y Auditoría Fiscal en segundos</h1>
+        <p class="lead">
+          Deja de perder horas copiando facturas o pagando rentas mensuales en la nube.
+          Procesa miles de XML, Pagos 2.0, Nómina 1.2 e Impuestos Locales directamente en tu computadora — tus facturas jamás salen de tu equipo.
+        </p>
+        <div class="cta-row">
+          <a href="#demo" class="btn btn-teal">Probar Demo Interactivo Gratis</a>
+          <a href="#precios" class="btn btn-white">Ver Licencias (Pago Único)</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <h3>Lo que entrega tu Excel automático (.xlsx)</h3>
+        <ul class="hero-list">
+          <li>✓ <strong>9 hojas con fórmulas nativas</strong> (SUM, SUMIFS, COUNTIFS)</li>
+          <li>✓ <strong>DIOT lista por RFC</strong> (Bases IVA 16%, 8%, 0%, Exento y No Objeto)</li>
+          <li>✓ <strong>IVA Preliminar por flujo real</strong> (PUE + Complementos de Pago 2.0/1.0)</li>
+          <li>✓ <strong>Auditoría de 22 reglas SAT</strong> (efectivo &gt;$2,000, PPD sin REP, S01, descuadres)</li>
+          <li>✓ <strong>Nómina 1.2 separada</strong> (percepciones, ISR 002, subsidio, neto)</li>
+          <li>✓ <strong>Sin instalar nada</strong>: abre con doble clic en Windows, Mac o Linux</li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <section id="demo" class="section">
+    <h2 class="section-title">Pruébalo ahora mismo con el motor real</h2>
+    <p class="section-sub">
+      Este demo corre 100% en tu navegador sin subir tus archivos a ningún servidor. Carga nuestro paquete de ejemplo (14 XML SAT reales sintéticos) o sube hasta <strong>5 archivos XML propios</strong> para descargar un Excel real.
+    </p>
+
+    <div class="demo-box">
+      <div class="demo-controls">
+        <button type="button" class="btn btn-navy" id="demo-sample-btn" data-testid="demo-sample-btn">
+          Probar con Paquete Demo (14 XML)
+        </button>
+
+        <label class="btn btn-outline file-label" for="demo-file-input">
+          Subir mis XML (máx. 5 en demo)
+          <input
+            id="demo-file-input"
+            type="file"
+            multiple
+            accept=".xml,.zip"
+            data-testid="demo-file-input"
+          />
+        </label>
+
+        <button type="button" class="btn btn-teal" id="demo-export-xlsx-btn" data-testid="demo-export-xlsx-btn" disabled>
+          Descargar Excel (.xlsx · 9 hojas)
+        </button>
+      </div>
+
+      <div id="demo-limit-banner" class="limit-banner" data-testid="demo-limit-banner">
+        <div>
+          <strong>Límite del demo alcanzado (máximo 5 archivos XML propios).</strong>
+          Se procesaron únicamente los primeros 5 comprobantes. Obtén la licencia completa para procesar paquetes ZIP masivos sin límite de archivos.
+        </div>
+        <a href="#precios" class="btn btn-navy" style="padding:8px 14px;font-size:13px;">Desbloquear Versión Completa</a>
+      </div>
+
+      <div class="demo-kpis" id="demo-kpis">
+        <div class="demo-kpi"><span>CFDIs Válidos</span><strong id="d-valid">0</strong></div>
+        <div class="demo-kpi"><span>Ingresos Netos MXN</span><strong id="d-ingresos">$0.00</strong></div>
+        <div class="demo-kpi"><span>Gastos Netos MXN</span><strong id="d-gastos">$0.00</strong></div>
+        <div class="demo-kpi"><span>IVA Preliminar</span><strong id="d-iva">$0.00</strong></div>
+        <div class="demo-kpi"><span>Alertas Fiscales</span><strong id="d-alertas">0</strong></div>
+      </div>
+
+      <div id="demo-table-wrap" class="demo-table-wrap">
+        <p style="text-align:center;color:#64748b;padding:24px;">
+          Haz clic en <strong>Probar con Paquete Demo (14 XML)</strong> o sube tus XML para ver resultados reales y descargar el archivo Excel.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="comparativa" class="section" style="padding-top:10px;">
+    <h2 class="section-title">¿Por qué despachos y PyMEs cambian a CFDI→Excel Pro?</h2>
+    <p class="section-sub">Compara el costo real y la privacidad frente a hojas manuales, macros bloqueadas y rentas SaaS.</p>
+
+    <div class="demo-box" style="padding:0;overflow:hidden;">
+      <table>
+        <thead>
+          <tr>
+            <th>Característica</th>
+            <th>Excel Manual / Macros VBA</th>
+            <th>SaaS Contable en la Nube</th>
+            <th>CFDI→Excel Pro (Pago Único)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Costo anual</td>
+            <td>Horas de captura cada mes</td>
+            <td>$4,000 – $12,000+ MXN / año</td>
+            <td><strong>Desde $999 MXN pago único</strong></td>
+          </tr>
+          <tr>
+            <td>Privacidad de tus XML</td>
+            <td>Local</td>
+            <td>Se suben a servidores externos</td>
+            <td><strong>100% Offline en tu equipo</strong></td>
+          </tr>
+          <tr>
+            <td>Pagos 2.0 + Nómina 1.2 + ImpLocal</td>
+            <td>Difícil / incompleto</td>
+            <td>Depende del plan</td>
+            <td><strong>Incluido completo (SAT 2026)</strong></td>
+          </tr>
+          <tr>
+            <td>Instalación y compatibilidad</td>
+            <td>Macros bloqueadas por Office</td>
+            <td>Requiere internet constante</td>
+            <td><strong>Doble clic en Windows, Mac y Linux</strong></td>
+          </tr>
+          <tr>
+            <td>Auditoría Art. 27 LISR / PPD / S01</td>
+            <td>Revisión manual</td>
+            <td>Básica o módulo extra</td>
+            <td><strong>22 reglas automáticas con semáforo</strong></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="precios" class="section" style="padding-top:10px;">
+    <h2 class="section-title">Licencias de Pago Único (Sin rentas mensuales)</h2>
+    <p class="section-sub">Entrega inmediata en paquete ZIP listo para usar. Paga con Mercado Pago, tarjeta (Stripe), Gumroad o transferencia SPEI.</p>
+
+    <div class="grid-3">
+      <div class="card">
+        <h3>Licencia Individual / PyME</h3>
+        <div class="price" id="price-ind-mxn">$999 MXN</div>
+        <div class="price-usd" id="price-ind-usd">≈ $55 USD · Pago único</div>
+        <ul class="feature-list">
+          <li>✓ Uso ilimitado en 1 equipo (Windows/Mac/Linux)</li>
+          <li>✓ Sin límite de archivos XML ni ZIP masivos</li>
+          <li>✓ Libro Excel de 9 hojas + CSV UTF-8 + JSON</li>
+          <li>✓ Guía rápida en español + actualizaciones v1.x</li>
+        </ul>
+        <div class="pay-links">
+          <a class="btn btn-navy pay-mp" href="#" target="_blank" rel="noopener">Pagar con Mercado Pago</a>
+          <a class="btn btn-outline pay-stripe" href="#" target="_blank" rel="noopener">Pagar con Tarjeta (Stripe)</a>
+          <a class="btn btn-outline pay-gumroad" href="#" target="_blank" rel="noopener">Comprar en Gumroad</a>
+        </div>
+      </div>
+
+      <div class="card featured">
+        <span class="badge-popular">Más popular · Despachos</span>
+        <h3>Licencia Despacho Contable</h3>
+        <div class="price" id="price-desp-mxn">$1,899 MXN</div>
+        <div class="price-usd" id="price-desp-usd">≈ $99 USD · Pago único</div>
+        <ul class="feature-list">
+          <li>✓ Hasta 5 equipos de tu despacho contable</li>
+          <li>✓ Encabezado personalizable con el nombre de tu despacho</li>
+          <li>✓ Incluye herramienta CLI para automatizar cierres por lotes</li>
+          <li>✓ Soporte prioritario por WhatsApp 30 días</li>
+        </ul>
+        <div class="pay-links">
+          <a class="btn btn-teal pay-mp" href="#" target="_blank" rel="noopener">Pagar con Mercado Pago</a>
+          <a class="btn btn-outline pay-stripe" href="#" target="_blank" rel="noopener">Pagar con Tarjeta (Stripe)</a>
+          <a class="btn btn-outline pay-gumroad" href="#" target="_blank" rel="noopener">Comprar en Gumroad</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Implementación Express (Llave en Mano)</h3>
+        <div class="price" id="price-exp-mxn">$2,499 MXN</div>
+        <div class="price-usd" id="price-exp-usd">≈ $135 USD · Pago único</div>
+        <ul class="feature-list">
+          <li>✓ Todo lo de Licencia Despacho Contable</li>
+          <li>✓ Sesión 1-a-1 (30 min) para configurar tu primer cierre</li>
+          <li>✓ Script de automatización personalizado para tus carpetas</li>
+          <li>✓ Plantilla lista para presentar reportes a tus clientes</li>
+        </ul>
+        <div class="pay-links">
+          <a class="btn btn-navy pay-wa" href="#" target="_blank" rel="noopener">Agendar y Pagar por WhatsApp</a>
+          <a class="btn btn-outline pay-mp" href="#" target="_blank" rel="noopener">Pagar con Mercado Pago</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="spei-box" id="spei-box">
+      <strong>¿Prefieres transferencia SPEI?</strong> <span id="spei-text"></span>
+    </div>
+  </section>
+
+  <section id="faq" class="section" style="padding-top:10px;">
+    <h2 class="section-title">Preguntas Frecuentes</h2>
+    <div class="faq-list">
+      <details class="faq">
+        <summary>¿Necesito instalar Python, Node o habilitar macros en Excel?</summary>
+        <p>No. La versión de escritorio abre directamente en tu navegador (Chrome, Edge o Safari) con doble clic en el lanzador de Windows, Mac o Linux. Cero bloqueos de macros y cero alertas de antivirus.</p>
+      </details>
+      <details class="faq">
+        <summary>¿Mis facturas XML o la información de mis clientes se sube a internet?</summary>
+        <p>Jamás. Todo el procesamiento ocurre en la memoria local de tu computadora. Puedes desconectar el Wi-Fi y la herramienta seguirá funcionando exactamente igual.</p>
+      </details>
+      <details class="faq">
+        <summary>¿Soporta CFDI 3.3 antiguos y CFDI 4.0 con Pagos 2.0 y Nómina 1.2?</summary>
+        <p>Sí. Reconoce automáticamente CFDI 3.3 y 4.0, Timbre Fiscal Digital 1.1, Complemento de Pagos 1.0 y 2.0, Nómina 1.2 (Rev. E), Impuestos Locales 1.0 (como ISH hotelero) y catálogos SAT 2026.</p>
+      </details>
+      <details class="faq">
+        <summary>¿Cómo recibo la herramienta después de pagar?</summary>
+        <p>Recibes el archivo <code>CFDI-Excel-Pro-v1.0.zip</code> (~400 KB) con la app offline, los lanzadores para Windows/Mac/Linux, la guía rápida en español y un paquete de XML de prueba.</p>
+      </details>
+    </div>
+  </section>
+
+  <a id="whatsapp-fab" class="whatsapp-fab" href="#" target="_blank" rel="noopener">
+    WhatsApp · Dudas o Compra
+  </a>
+
+  <footer>
+    <p id="footer-copy">CFDI→Excel Pro · Herramienta Contable Offline para México (SAT Anexo 20).</p>
+  </footer>
+
+  <script src="./config.js"></script>
+  <script src="./cfdi-core.bundle.js"></script>
+  <script src="./demo-data.bundle.js"></script>
+  <script src="./landing.js"></script>
+</body>
+</html>
